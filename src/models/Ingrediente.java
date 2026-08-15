@@ -71,7 +71,7 @@ public class Ingrediente extends BaseModel{
     }
 
     /**
-     * Método para asignar un nombre_ingrediente a un objeto Ingrediente.
+     * Método para asignar un nombre_ingrediente a un objeto Ingrediente
      * @param exitencia_inventario the existencia_inventario to set
      */
     public void setExitencia_inventario(BigDecimal exitencia_inventario) {
